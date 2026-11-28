@@ -1,0 +1,5 @@
+node_modules/
+_fonts-src/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+{
+  "name": "dsh-custom-fonts",
+  "version": "0.1.0",
+  "description": "Bundled variable webfonts for the DeepSeek Harness web GUI: Schibsted Grotesk (UI), Noto Sans SC (CJK) and JetBrains Mono (code), served locally through the plugin asset route.",
+  "license": "MIT",
+  "author": "me9rez",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "font",
+    "webfont",
+    "fontsource"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./assets/*": "./assets/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "scripts": {
+    "build:fonts": "node scripts/build-fonts.mjs",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/noto-sans-sc": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
