@@ -1,5 +1,5 @@
 /**
- * dsh-custom-fonts — host half.
+ * dsh-better-fonts — host half.
  *
  * A no-op loader entry: the feature lives in the browser half (`./client`),
  * which dsh-client-modules loads through this package's `dsh.client`

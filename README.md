@@ -1,4 +1,4 @@
-# dsh-custom-fonts
+# dsh-better-fonts
 
 给 DeepSeek Harness Web GUI 换一套自带的可变字体，字体文件随插件一起分发、由 DSH 本地服务，不联网、不依赖系统安装字体。
 
@@ -11,7 +11,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:me9rez/dsh-custom-fonts
+dsh plugin --profile web add github:me9rez/dsh-better-fonts
 ```
 
 装完重启 `dsh web`。插件声明了 `dsh.client.immediately`，页面加载时就会注入样式。
@@ -19,7 +19,7 @@ dsh plugin --profile web add github:me9rez/dsh-custom-fonts
 本地开发时也可以直接装目录：
 
 ```sh
-dsh plugin --profile web add file:/path/to/dsh-custom-fonts
+dsh plugin --profile web add file:/path/to/dsh-better-fonts
 ```
 
 ## 换字体
@@ -46,7 +46,7 @@ DSH Web 的字号 token 全部派生自两个 CSS 变量：
 
 主题 bundle 把它们定义在 `body` 上（值来自 `--dsh-font-family-text` / `--dsh-font-family-code`）。同优先级的 `:root, body` 规则会被它盖掉，所以这里用 `html body`（更高 specificity）同时设置源变量和结果变量。
 
-`@font-face` 的 `src` 指向 `/plugins/dsh-custom-fonts/assets/<包名>/files/*.woff2`，由 `dsh-client-modules` 的包资源路由提供。前提是 `package.json` 里声明了 `exports["./assets/*"]`；该路由只服务 `.svg/.png/.webp/.jpg/.woff2/.woff/.ttf/.otf`，所以 CSS 必须内嵌进 `client.js`，不能作为独立文件引用。
+`@font-face` 的 `src` 指向 `/plugins/dsh-better-fonts/assets/<包名>/files/*.woff2`，由 `dsh-client-modules` 的包资源路由提供。前提是 `package.json` 里声明了 `exports["./assets/*"]`；该路由只服务 `.svg/.png/.webp/.jpg/.woff2/.woff/.ttf/.otf`，所以 CSS 必须内嵌进 `client.js`，不能作为独立文件引用。
 
 ## 目录
 

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-custom-fonts",
+  "name": "dsh-better-fonts",
   "version": "0.1.0",
   "description": "Bundled variable webfonts for the DeepSeek Harness web GUI: Schibsted Grotesk (UI), Noto Sans SC (CJK) and JetBrains Mono (code), served locally through the plugin asset route.",
   "license": "MIT",
