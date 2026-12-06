@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "更好的字体",
+    "description": "给 DSH Web 界面打包一套可变字体：Schibsted Grotesk（界面）、Noto Sans SC（中文）、JetBrains Mono（代码），由插件本地提供，不联网、不用装系统字体。"
+  }
+}
